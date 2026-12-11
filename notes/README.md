@@ -26,7 +26,7 @@ Chapters follow the order a typical first course in ODEs teaches them. Each chap
 | 11 | [Reduction of order](2-second-order/11-reduction-of-order.md) · [practice](../practice/2-second-order/11-reduction-of-order.md) · [solutions](../solutions/2-second-order/11-reduction-of-order.md) | Available |
 | 12 | [Undetermined coefficients](2-second-order/12-undetermined-coefficients.md) · [practice](../practice/2-second-order/12-undetermined-coefficients.md) · [solutions](../solutions/2-second-order/12-undetermined-coefficients.md) | Available |
 | 13 | [Variation of parameters](2-second-order/13-variation-of-parameters.md) · [practice](../practice/2-second-order/13-variation-of-parameters.md) · [solutions](../solutions/2-second-order/13-variation-of-parameters.md) | Available |
-| 14 | Spring–mass systems | Planned |
+| 14 | [Spring–mass systems](2-second-order/14-spring-mass.md) · [practice](../practice/2-second-order/14-spring-mass.md) · [solutions](../solutions/2-second-order/14-spring-mass.md) | Available |
 
 ## Part 3 · Laplace Transforms
 

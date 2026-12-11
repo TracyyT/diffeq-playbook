@@ -257,4 +257,4 @@ Full solutions: [solutions/2-second-order/13-variation-of-parameters.md](../../s
 
 ---
 
-[Chapter index](../README.md) · Previous: [12 Undetermined Coefficients](12-undetermined-coefficients.md) · Next: 14 Spring–Mass Systems (coming soon)
+[Chapter index](../README.md) · Previous: [12 Undetermined Coefficients](12-undetermined-coefficients.md) · Next: [14 Spring–Mass Systems](14-spring-mass.md)
