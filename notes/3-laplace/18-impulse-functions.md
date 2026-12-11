@@ -2,7 +2,7 @@
 
 > **Part 3 · Laplace Transforms** · [Chapter index](../README.md)
 >
-> **Before this chapter:** [Chapter 17 (step functions)](17-step-functions.md), especially the t-shift rule and inverting $e^{-cs}$. Also Chapter 16 (solving IVPs with Laplace transforms).
+> **Before this chapter:** [Chapter 17 (step functions)](17-step-functions.md), especially the t-shift rule and inverting $e^{-cs}$. Also [Chapter 16 (solving IVPs with Laplace transforms)](16-inverse-transforms-ivps.md).
 >
 > **After this chapter you can:**
 > - explain what $\delta(t - c)$ models and why it isn't an ordinary function;

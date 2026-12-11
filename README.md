@@ -25,10 +25,11 @@ The guide is being written one chapter at a time. **Available** means written, v
 | | Status |
 |---|---|
 | Chapter 15: The Laplace transform (notes, practice, solutions, figures) | Available |
+| Chapter 16: Inverse transforms and solving IVPs (notes, practice, solutions, figures) | Available |
 | Chapter 17: Step functions (notes, practice, solutions, figures) | Available |
 | Chapter 18: Impulse functions (notes, practice, solutions, figures) | Available |
 | Verification suite, math linter, link checker | Available |
-| Chapters 1–14, 16, and 19–29 | Planned |
+| Chapters 1–14 and 19–29 | Planned |
 | Cheat sheets (Markdown and printable PDF) | Planned |
 | Interactive tools on GitHub Pages | Planned |
 | Full website with notes and tools | Planned |
@@ -59,7 +60,7 @@ The parts build on each other in order. Within a part, follow the chapter number
 *Chapters 09–14 · Planned*
 
 **Part 3 · Laplace transforms.** The transform and its domain; inverse transforms with partial fractions; solving IVPs; step functions and piecewise forcing; impulse functions; convolution.
-*Chapters 15–19 · [15](notes/3-laplace/15-laplace-transform.md), [17](notes/3-laplace/17-step-functions.md), and [18](notes/3-laplace/18-impulse-functions.md) available; 16 and 19 planned*
+*Chapters 15–19 · [15](notes/3-laplace/15-laplace-transform.md), [16](notes/3-laplace/16-inverse-transforms-ivps.md), [17](notes/3-laplace/17-step-functions.md), and [18](notes/3-laplace/18-impulse-functions.md) available; 19 planned*
 
 **Part 4 · Power series solutions.** Convergence and radius; index shifting; recurrence relations; series solutions near ordinary points; lower bounds on the radius of convergence.
 *Chapters 20–22 · Planned*
@@ -74,6 +75,7 @@ The parts build on each other in order. Within a part, follow the chapter number
 | Chapter | Problems | Solutions |
 |---|---|---|
 | 15 · The Laplace transform | [practice](practice/3-laplace/15-laplace-transform.md) | [solutions](solutions/3-laplace/15-laplace-transform.md) |
+| 16 · Inverse transforms and IVPs | [practice](practice/3-laplace/16-inverse-transforms-ivps.md) | [solutions](solutions/3-laplace/16-inverse-transforms-ivps.md) |
 | 17 · Step functions | [practice](practice/3-laplace/17-step-functions.md) | [solutions](solutions/3-laplace/17-step-functions.md) |
 | 18 · Impulse functions | [practice](practice/3-laplace/18-impulse-functions.md) | [solutions](solutions/3-laplace/18-impulse-functions.md) |
 
