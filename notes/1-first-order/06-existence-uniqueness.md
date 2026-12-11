@@ -217,4 +217,4 @@ Full solutions: [solutions/1-first-order/06-existence-uniqueness.md](../../solut
 
 ---
 
-[Chapter index](../README.md) · Previous: [05 Modeling](05-modeling.md) · Next: 07 Autonomous Equations and Phase Lines (coming soon)
+[Chapter index](../README.md) · Previous: [05 Modeling](05-modeling.md) · Next: [07 Autonomous Equations and Phase Lines](07-autonomous-equations.md)

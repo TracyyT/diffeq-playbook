@@ -199,7 +199,7 @@ Run it from the `visualizations/` folder, or copy the file next to your own scri
 
 ## Special cases worth knowing
 
-- **Autonomous ($y' = f(y)$):** every column is identical, and the equilibria are horizontal lines. Chapter 07 turns this into the phase line.
+- **Autonomous ($y' = f(y)$):** every column is identical, and the equilibria are horizontal lines. [Chapter 07](07-autonomous-equations.md) turns this into the phase line.
 - **No $y$ at all ($y' = f(t)$):** every row is identical, and all solutions are vertical shifts of one another ($y = \int f + C$).
 - **Linear in $y$:** isoclines are easy to solve for. When an isocline is a straight line whose slope equals its $m$ value, it's a straight-line solution (Example 2.2).
 - **Homogeneous-type fields** like $y' = y/t$ or $y' = -t/y$: isoclines are lines through the origin, since the slope depends only on $y/t$.
