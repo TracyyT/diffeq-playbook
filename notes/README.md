@@ -12,7 +12,7 @@ Chapters follow the order a typical first course in ODEs teaches them. Each chap
 | 02 | [Direction fields and sketching solutions](1-first-order/02-direction-fields.md) · [practice](../practice/1-first-order/02-direction-fields.md) · [solutions](../solutions/1-first-order/02-direction-fields.md) | Available |
 | 03 | [Separable equations](1-first-order/03-separable-equations.md) · [practice](../practice/1-first-order/03-separable-equations.md) · [solutions](../solutions/1-first-order/03-separable-equations.md) | Available |
 | 04 | [Linear equations and integrating factors](1-first-order/04-linear-equations.md) · [practice](../practice/1-first-order/04-linear-equations.md) · [solutions](../solutions/1-first-order/04-linear-equations.md) | Available |
-| 05 | Modeling with first-order equations | Planned |
+| 05 | [Modeling with first-order equations](1-first-order/05-modeling.md) · [practice](../practice/1-first-order/05-modeling.md) · [solutions](../solutions/1-first-order/05-modeling.md) | Available |
 | 06 | Existence and uniqueness | Planned |
 | 07 | Autonomous equations and phase lines | Planned |
 | 08 | Exact equations | Planned |

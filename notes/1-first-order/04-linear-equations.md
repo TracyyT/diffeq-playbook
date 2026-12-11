@@ -244,4 +244,4 @@ Full solutions: [solutions/1-first-order/04-linear-equations.md](../../solutions
 
 ---
 
-[Chapter index](../README.md) · Previous: [03 Separable Equations](03-separable-equations.md) · Next: 05 Modeling with First-Order Equations (coming soon)
+[Chapter index](../README.md) · Previous: [03 Separable Equations](03-separable-equations.md) · Next: [05 Modeling with First-Order Equations](05-modeling.md)
