@@ -227,7 +227,7 @@ The general solution is $y = c_1\cos 2t + c_2\sin 2t$.
 
 **(b)** Again $c_1 = 0$, so $y = c_2\sin 2t$. But $`y\!\left(\frac{\pi}{2}\right) = c_2\sin\pi = 0 \ne 1`$ for every $c_2$. **No solution.**
 
-**Why the difference from IVPs.** The existence and uniqueness theorem (Chapter 10) covers *initial* conditions ($y$ and $y'$ at one time). Conditions at two different times aren't covered, and they can fail either way.
+**Why the difference from IVPs.** The existence and uniqueness theorem ([Chapter 10](../../notes/2-second-order/10-wronskian.md#101-existence-and-uniqueness-for-second-order-linear-equations)) covers *initial* conditions ($y$ and $y'$ at one time). Conditions at two different times aren't covered, and they can fail either way.
 
 ---
 
