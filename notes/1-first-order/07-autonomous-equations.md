@@ -211,4 +211,4 @@ Full solutions: [solutions/1-first-order/07-autonomous-equations.md](../../solut
 
 ---
 
-[Chapter index](../README.md) · Previous: [06 Existence and Uniqueness](06-existence-uniqueness.md) · Next: 08 Exact Equations (coming soon)
+[Chapter index](../README.md) · Previous: [06 Existence and Uniqueness](06-existence-uniqueness.md) · Next: [08 Exact Equations](08-exact-equations.md)

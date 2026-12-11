@@ -15,7 +15,7 @@ Chapters follow the order a typical first course in ODEs teaches them. Each chap
 | 05 | [Modeling with first-order equations](1-first-order/05-modeling.md) · [practice](../practice/1-first-order/05-modeling.md) · [solutions](../solutions/1-first-order/05-modeling.md) | Available |
 | 06 | [Existence and uniqueness](1-first-order/06-existence-uniqueness.md) · [practice](../practice/1-first-order/06-existence-uniqueness.md) · [solutions](../solutions/1-first-order/06-existence-uniqueness.md) | Available |
 | 07 | [Autonomous equations and phase lines](1-first-order/07-autonomous-equations.md) · [practice](../practice/1-first-order/07-autonomous-equations.md) · [solutions](../solutions/1-first-order/07-autonomous-equations.md) | Available |
-| 08 | Exact equations | Planned |
+| 08 | [Exact equations](1-first-order/08-exact-equations.md) · [practice](../practice/1-first-order/08-exact-equations.md) · [solutions](../solutions/1-first-order/08-exact-equations.md) | Available |
 
 ## Part 2 · Second-Order Linear Equations
 
