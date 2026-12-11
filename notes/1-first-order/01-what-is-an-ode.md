@@ -104,7 +104,7 @@ The condition $y(0) = 1$ involves $t = 0$, which lies in $(-\infty, 1)$. So the 
 
 ![Graph of y = 1/(1 − t). On the left of the dotted line t = 1, the solid curve passes through (0, 1) and rises steeply to +∞ as t approaches 1; it is labeled "solution of the IVP y(0) = 1: lives on (−∞, 1)". On the right, a dashed curve comes up from −∞ just after t = 1 and approaches 0; it is labeled "a different solution, on (1, ∞)".](../../assets/figures/ch01-one-interval.svg)
 
-Notice that nothing in the equation $y' = y^2$ "looks" dangerous at $t = 1$. The blow-up comes from the solution, not the equation. That's typical of nonlinear equations, and Chapter 06 explains how to predict it.
+Notice that nothing in the equation $y' = y^2$ "looks" dangerous at $t = 1$. The blow-up comes from the solution, not the equation. That's typical of nonlinear equations, and [Chapter 06](06-existence-uniqueness.md) explains how to predict it.
 
 ## 1.3 General solutions, particular solutions, and IVPs
 
