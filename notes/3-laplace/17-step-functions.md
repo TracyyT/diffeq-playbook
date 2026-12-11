@@ -2,7 +2,7 @@
 
 > **Part 3 · Laplace Transforms** · [Chapter index](../README.md)
 >
-> **Before this chapter:** [Chapter 15 (the Laplace transform)](15-laplace-transform.md) and Chapter 16 (inverse transforms and solving IVPs). You should be comfortable with partial fractions and the basic transform table.
+> **Before this chapter:** [Chapter 15 (the Laplace transform)](15-laplace-transform.md) and [Chapter 16 (inverse transforms and solving IVPs)](16-inverse-transforms-ivps.md). You should be comfortable with partial fractions and the basic transform table.
 >
 > **After this chapter you can:**
 > - write any piecewise function as a single formula using step functions;
@@ -503,4 +503,4 @@ Full solutions: [solutions/3-laplace/17-step-functions.md](../../solutions/3-lap
 
 ---
 
-[Chapter index](../README.md) · Previous: 16 Inverse Transforms and IVPs (coming soon) · Next: [18 Impulse Functions](18-impulse-functions.md)
+[Chapter index](../README.md) · Previous: [16 Inverse Transforms and IVPs](16-inverse-transforms-ivps.md) · Next: [18 Impulse Functions](18-impulse-functions.md)
