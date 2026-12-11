@@ -218,4 +218,4 @@ Full solutions: [solutions/1-first-order/08-exact-equations.md](../../solutions/
 
 ---
 
-[Chapter index](../README.md) · Previous: [07 Autonomous Equations](07-autonomous-equations.md) · Next: 09 Homogeneous Equations with Constant Coefficients (coming soon)
+[Chapter index](../README.md) · Previous: [07 Autonomous Equations](07-autonomous-equations.md) · Next: [09 Homogeneous Equations with Constant Coefficients](../2-second-order/09-constant-coefficients.md)

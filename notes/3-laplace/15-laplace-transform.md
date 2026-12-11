@@ -2,7 +2,7 @@
 
 > **Part 3 · Laplace Transforms** · [Chapter index](../README.md)
 >
-> **Before this chapter:** integration by parts, improper integrals, and limits like $\lim_{A\to\infty} e^{-kA}$. Chapter 09 (constant-coefficient equations) helps for motivation but isn't required.
+> **Before this chapter:** integration by parts, improper integrals, and limits like $\lim_{A\to\infty} e^{-kA}$. [Chapter 09](../2-second-order/09-constant-coefficients.md) (constant-coefficient equations) helps for motivation but isn't required.
 >
 > **After this chapter you can:**
 > - compute a Laplace transform straight from the definition, including its domain;

@@ -342,7 +342,7 @@ a\big(s^2Y - sy(0) - y'(0)\big) + b\big(sY - y(0)\big) + cY = G(s),
 Y(s) = \frac{G(s) + (as + b)\,y(0) + a\,y'(0)}{as^2 + bs + c}.
 ```
 
-The denominator $as^2 + bs + c$ is the **characteristic polynomial** from Chapter 09. That explains everything above:
+The denominator $as^2 + bs + c$ is the **characteristic polynomial** from [Chapter 09](../2-second-order/09-constant-coefficients.md). That explains everything above:
 
 - Its roots become the denominator factors, which become the exponentials and sines/cosines in $y$.
 - A repeated root $(s - r)^2$ produces $te^{rt}$ automatically. You don't need to remember the "multiply by $t$" rule.
