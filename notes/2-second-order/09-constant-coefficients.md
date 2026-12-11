@@ -20,7 +20,7 @@ For $ay'' + by' + cy = 0$ with constant $a$, $b$, $c$, guess a solution of the f
 
 - A **second-order, linear, homogeneous** equation with **constant** coefficients: $ay'' + by' + cy = 0$, with $a$, $b$, $c$ numbers.
 - The same idea works for higher-order constant-coefficient equations (Practice P09.C5).
-- **Not here:** variable coefficients like $t^2y'' + ty' - y = 0$ (Chapters 10–11), or a nonzero right side (Chapters 12–13).
+- **Not here:** variable coefficients like $t^2y'' + ty' - y = 0$ (Chapters [10](10-wronskian.md)–11), or a nonzero right side (Chapters 12–13).
 
 ---
 
@@ -49,7 +49,7 @@ Since $e^{rt}$ is never zero, $y = e^{rt}$ is a solution exactly when $r$ solves
 a(c_1y_1 + c_2y_2)'' + b(c_1y_1 + c_2y_2)' + c(c_1y_1 + c_2y_2) = c_1\big(ay_1'' + by_1' + cy_1\big) + c_2\big(ay_2'' + by_2' + cy_2\big) = 0.
 ```
 
-This works because every term is linear in $y$. A second-order equation needs **two** independent solutions, so that the two constants can match the two initial conditions $y(t_0)$ and $y'(t_0)$. Chapter 10 makes "independent" precise; in this chapter it means "not a constant multiple of each other".
+This works because every term is linear in $y$. A second-order equation needs **two** independent solutions, so that the two constants can match the two initial conditions $y(t_0)$ and $y'(t_0)$. [Chapter 10](10-wronskian.md) makes "independent" precise; in this chapter it means "not a constant multiple of each other".
 
 The discriminant $b^2 - 4ac$ decides which of three cases you're in.
 
@@ -247,4 +247,4 @@ Full solutions: [solutions/2-second-order/09-constant-coefficients.md](../../sol
 
 ---
 
-[Chapter index](../README.md) · Previous: [08 Exact Equations](../1-first-order/08-exact-equations.md) · Next: 10 The Wronskian and Fundamental Sets (coming soon)
+[Chapter index](../README.md) · Previous: [08 Exact Equations](../1-first-order/08-exact-equations.md) · Next: [10 The Wronskian and Fundamental Sets](10-wronskian.md)

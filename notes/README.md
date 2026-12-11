@@ -22,7 +22,7 @@ Chapters follow the order a typical first course in ODEs teaches them. Each chap
 | # | Chapter | Status |
 |---|---|---|
 | 09 | [Homogeneous equations with constant coefficients](2-second-order/09-constant-coefficients.md) · [practice](../practice/2-second-order/09-constant-coefficients.md) · [solutions](../solutions/2-second-order/09-constant-coefficients.md) | Available |
-| 10 | The Wronskian and fundamental sets of solutions | Planned |
+| 10 | [The Wronskian and fundamental sets of solutions](2-second-order/10-wronskian.md) · [practice](../practice/2-second-order/10-wronskian.md) · [solutions](../solutions/2-second-order/10-wronskian.md) | Available |
 | 11 | Reduction of order | Planned |
 | 12 | Undetermined coefficients | Planned |
 | 13 | Variation of parameters | Planned |
