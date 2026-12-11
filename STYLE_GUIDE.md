@@ -40,7 +40,7 @@ GitHub renders math with MathJax, but the Markdown parser runs first and can str
 
    Never use `$$ ... $$`.
 
-2. **Inline math** uses `$...$`. If it contains a backslash followed by punctuation, such as `\{`, `\}`, `\,`, or `\\`, use the backtick form `` $`...`$ `` instead:
+2. **Inline math** uses `$...$`. If it contains a backslash followed by punctuation, such as `\{`, `\}`, `\,`, or `\\`, or an asterisk (as in the convolution $`f * g`$), use the backtick form `` $`...`$ `` instead:
 
    ```markdown
    The transform $`\mathcal{L}\{u_c\}`$ is valid for $s > 0$.

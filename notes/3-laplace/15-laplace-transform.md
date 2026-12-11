@@ -191,7 +191,7 @@ F(s) = \frac{3}{s} - \frac{4}{s-2} + \frac{15}{s^2+9}, \qquad s > 2.
 The domain is the most restrictive one, $s > \max(0, 2, 0) = 2$.
 
 > [!WARNING]
-> Linearity covers sums and constant multiples **only**. The transform of a product is *not* the product of transforms: $`\mathcal{L}\{fg\} \ne \mathcal{L}\{f\}\,\mathcal{L}\{g\}`$. Quick counterexample: $`\mathcal{L}\{1\cdot 1\} = 1/s`$, but $`\mathcal{L}\{1\}\mathcal{L}\{1\} = 1/s^2`$. (The product rule for transforms involves *convolution*, Chapter 19.)
+> Linearity covers sums and constant multiples **only**. The transform of a product is *not* the product of transforms: $`\mathcal{L}\{fg\} \ne \mathcal{L}\{f\}\,\mathcal{L}\{g\}`$. Quick counterexample: $`\mathcal{L}\{1\cdot 1\} = 1/s`$, but $`\mathcal{L}\{1\}\mathcal{L}\{1\} = 1/s^2`$. (The product rule for transforms involves *convolution*, [Chapter 19](19-convolution.md).)
 
 ## 15.4 The table, and doing algebra first
 

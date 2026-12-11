@@ -281,7 +281,7 @@ Transforming gives $(as^2 + bs + c)Y = 1$, so
 Y(s) = \frac{1}{as^2 + bs + c}.
 ```
 
-This $Y$ is called the **transfer function**, and its inverse $h(t)$ is the **impulse response**. It's a fingerprint of the system: it depends only on $a$, $b$, $c$. In Chapter 19 you'll see that once you know $h$, you can write the response to *any* forcing $g$ as an integral involving $h$ and $g$.
+This $Y$ is called the **transfer function**, and its inverse $h(t)$ is the **impulse response**. It's a fingerprint of the system: it depends only on $a$, $b$, $c$. In [Chapter 19](19-convolution.md) you'll see that once you know $h$, you can write the response to *any* forcing $g$ as an integral involving $h$ and $g$.
 
 ### Example 18.7: an impulse response
 
@@ -339,4 +339,4 @@ Full solutions: [solutions/3-laplace/18-impulse-functions.md](../../solutions/3-
 
 ---
 
-[Chapter index](../README.md) · Previous: [17 Step Functions](17-step-functions.md) · Next: 19 Convolution (coming soon)
+[Chapter index](../README.md) · Previous: [17 Step Functions](17-step-functions.md) · Next: [19 Convolution](19-convolution.md)
