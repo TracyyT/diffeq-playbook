@@ -2,7 +2,7 @@
 
 > **Part 3 · Laplace Transforms** · [Chapter index](../README.md)
 >
-> **Before this chapter:** Chapter 15 (the Laplace transform) and Chapter 16 (inverse transforms and solving IVPs). You should be comfortable with partial fractions and the basic transform table.
+> **Before this chapter:** [Chapter 15 (the Laplace transform)](15-laplace-transform.md) and Chapter 16 (inverse transforms and solving IVPs). You should be comfortable with partial fractions and the basic transform table.
 >
 > **After this chapter you can:**
 > - write any piecewise function as a single formula using step functions;
