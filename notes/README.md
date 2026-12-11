@@ -10,7 +10,7 @@ Chapters follow the order a typical first course in ODEs teaches them. Each chap
 |---|---|---|
 | 01 | [What an ODE is: solutions, IVPs, classification](1-first-order/01-what-is-an-ode.md) · [practice](../practice/1-first-order/01-what-is-an-ode.md) · [solutions](../solutions/1-first-order/01-what-is-an-ode.md) | Available |
 | 02 | [Direction fields and sketching solutions](1-first-order/02-direction-fields.md) · [practice](../practice/1-first-order/02-direction-fields.md) · [solutions](../solutions/1-first-order/02-direction-fields.md) | Available |
-| 03 | Separable equations | Planned |
+| 03 | [Separable equations](1-first-order/03-separable-equations.md) · [practice](../practice/1-first-order/03-separable-equations.md) · [solutions](../solutions/1-first-order/03-separable-equations.md) | Available |
 | 04 | Linear equations and integrating factors | Planned |
 | 05 | Modeling with first-order equations | Planned |
 | 06 | Existence and uniqueness | Planned |
