@@ -150,7 +150,7 @@ Once the field is drawn, look for:
 - **Dependence on the start.** In Example 2.1 the start doesn't change the long-run limit. For other equations it does. For $y' = y(y - 1)$, for example, starting just above 1 sends the solution off to infinity, while starting just below 1 sends it toward 0.
 - **Places to be careful:** curves where $f$ is undefined, and regions where segments are nearly vertical.
 
-**Solution curves don't cross.** If two solution curves met at a point, there would be two different solutions through the same initial condition. For the equations in this course (whenever $f$ and $\partial f/\partial y$ are continuous), that can't happen. Chapter 06 makes this precise. When sketching, this rule is a strong check: curves can get close, but they never cross or touch.
+**Solution curves don't cross.** If two solution curves met at a point, there would be two different solutions through the same initial condition. For the equations in this course (whenever $f$ and $\partial f/\partial y$ are continuous), that can't happen. [Chapter 06](06-existence-uniqueness.md) makes this precise. When sketching, this rule is a strong check: curves can get close, but they never cross or touch.
 
 ## 2.5 Plotting with Python
 

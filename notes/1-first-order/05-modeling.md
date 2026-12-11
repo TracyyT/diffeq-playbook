@@ -214,4 +214,4 @@ Full solutions: [solutions/1-first-order/05-modeling.md](../../solutions/1-first
 
 ---
 
-[Chapter index](../README.md) · Previous: [04 Linear Equations](04-linear-equations.md) · Next: 06 Existence and Uniqueness (coming soon)
+[Chapter index](../README.md) · Previous: [04 Linear Equations](04-linear-equations.md) · Next: [06 Existence and Uniqueness](06-existence-uniqueness.md)

@@ -122,7 +122,7 @@ y' - \frac{1}{t}\,y = t\cos t, \qquad p = -\frac{1}{t},\quad g = t\cos t.
 y(t) = t\sin t + 2t, \qquad t > 0.
 ```
 
-**The interval.** We divided by $t$, so the method only works on an interval avoiding $t = 0$. The initial time $\pi$ lies in $(0, \infty)$, so that's our interval. Chapter 06 shows how to find this interval *before* solving.
+**The interval.** We divided by $t$, so the method only works on an interval avoiding $t = 0$. The initial time $\pi$ lies in $(0, \infty)$, so that's our interval. [Chapter 06](06-existence-uniqueness.md) shows how to find this interval *before* solving.
 
 ### Example 4.3: sometimes the product is already there
 
