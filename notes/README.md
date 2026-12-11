@@ -35,7 +35,7 @@ Chapters follow the order a typical first course in ODEs teaches them. Each chap
 | 15 | The Laplace transform | Planned |
 | 16 | Inverse transforms and solving IVPs | Planned |
 | 17 | [Step functions](3-laplace/17-step-functions.md) · [practice](../practice/3-laplace/17-step-functions.md) · [solutions](../solutions/3-laplace/17-step-functions.md) | Available |
-| 18 | Impulse functions | Planned |
+| 18 | [Impulse functions](3-laplace/18-impulse-functions.md) · [practice](../practice/3-laplace/18-impulse-functions.md) · [solutions](../solutions/3-laplace/18-impulse-functions.md) | Available |
 | 19 | Convolution | Planned |
 
 ## Part 4 · Power Series Solutions

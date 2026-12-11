@@ -503,4 +503,4 @@ Full solutions: [solutions/3-laplace/17-step-functions.md](../../solutions/3-lap
 
 ---
 
-[Chapter index](../README.md) · Previous: 16 Inverse Transforms and IVPs (coming soon) · Next: 18 Impulse Functions (coming soon)
+[Chapter index](../README.md) · Previous: 16 Inverse Transforms and IVPs (coming soon) · Next: [18 Impulse Functions](18-impulse-functions.md)

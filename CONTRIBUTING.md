@@ -23,7 +23,7 @@ Thanks for helping improve diffeq-playbook. Corrections are the most valuable co
 3. If you changed figures, regenerate them:
 
    ```sh
-   python visualizations/ch17_step_functions.py
+   python visualizations/ch17_step_functions.py   # one script per chapter
    ```
 
 4. Run the checks:
