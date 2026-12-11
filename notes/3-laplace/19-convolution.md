@@ -274,4 +274,4 @@ Full solutions: [solutions/3-laplace/19-convolution.md](../../solutions/3-laplac
 
 ---
 
-[Chapter index](../README.md) · Previous: [18 Impulse Functions](18-impulse-functions.md) · Next: 20 Power Series Review (coming soon)
+[Chapter index](../README.md) · Previous: [18 Impulse Functions](18-impulse-functions.md) · Next: [20 Power Series Review](../4-power-series/20-power-series.md)

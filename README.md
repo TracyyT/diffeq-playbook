@@ -29,7 +29,8 @@ The guide is being written one chapter at a time. **Available** means written, v
 | Direction field plotting tool ([visualizations/direction_field.py](visualizations/direction_field.py)) | Available |
 | Part 3: Laplace transforms, Chapters 15–19 (notes, practice, solutions, figures) | Available |
 | Verification suite, math linter, link checker | Available |
-| Parts 4–5: Power series and systems, Chapters 20–29 | Planned |
+| Chapter 20: Power series review | Available |
+| Chapters 21–29: Series solutions and systems | Planned |
 | Cheat sheets (Markdown and printable PDF) | Planned |
 | Interactive tools on GitHub Pages | Planned |
 | Full website with notes and tools | Planned |
@@ -63,7 +64,7 @@ The parts build on each other in order. Within a part, follow the chapter number
 *Chapters 15–19 · Available: [15](notes/3-laplace/15-laplace-transform.md), [16](notes/3-laplace/16-inverse-transforms-ivps.md), [17](notes/3-laplace/17-step-functions.md), [18](notes/3-laplace/18-impulse-functions.md), [19](notes/3-laplace/19-convolution.md)*
 
 **Part 4 · Power series solutions.** Convergence and radius; index shifting; recurrence relations; series solutions near ordinary points; lower bounds on the radius of convergence.
-*Chapters 20–22 · Planned*
+*Chapters 20–22 · Available: [20](notes/4-power-series/20-power-series.md); others planned*
 
 **Part 5 · Systems.** Matrices and eigenvalues; real, complex, and repeated eigenvalues; generalized eigenvectors; phase portraits and stability; the matrix exponential.
 *Chapters 23–29 · Planned*
@@ -93,6 +94,7 @@ The parts build on each other in order. Within a part, follow the chapter number
 | 17 · Step functions | [practice](practice/3-laplace/17-step-functions.md) | [solutions](solutions/3-laplace/17-step-functions.md) |
 | 18 · Impulse functions | [practice](practice/3-laplace/18-impulse-functions.md) | [solutions](solutions/3-laplace/18-impulse-functions.md) |
 | 19 · Convolution | [practice](practice/3-laplace/19-convolution.md) | [solutions](solutions/3-laplace/19-convolution.md) |
+| 20 · Power series review | [practice](practice/4-power-series/20-power-series.md) | [solutions](solutions/4-power-series/20-power-series.md) |
 
 All problems are original. Each has a stable ID (for example `P17.B3`), so you can point to it exactly when asking a question or reporting an error.
 
