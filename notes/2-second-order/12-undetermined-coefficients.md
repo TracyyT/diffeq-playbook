@@ -243,7 +243,7 @@ Match with $6\cos 3t$: $B = 1$, $A = 0$.
 Y = t\sin 3t.
 ```
 
-This solution **grows without bound**, even though the forcing stays between $-6$ and $6$: the forcing pushes at exactly the natural frequency of the system. This is **resonance**, studied further in Chapter 14.
+This solution **grows without bound**, even though the forcing stays between $-6$ and $6$: the forcing pushes at exactly the natural frequency of the system. This is **resonance**, studied further in [Chapter 14](14-spring-mass.md#144-forced-vibrations).
 
 ![Two solutions of y'' + 9y = 6 cos(ωt) starting from rest, for 0 ≤ t ≤ 10. The solid curve (ω = 3, resonance) is y = t sin 3t: it oscillates between dotted lines y = t and y = −t, reaching about ±9 to 10 by t = 10. The dashed curve (ω = 2) stays bounded, oscillating between about −2 and 2.4 throughout.](../../assets/figures/ch12-resonance.svg)
 

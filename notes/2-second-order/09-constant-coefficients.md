@@ -192,7 +192,7 @@ The discriminant $b^2 - 16$ is positive, zero, and negative for these three valu
 
 ![The three solutions of Example 9.6 plotted for 0 ≤ t ≤ 6, all starting at y = 1 with zero slope. The dotted curve (b = 5, two real roots) decays slowly to 0 without crossing it. The dashed curve (b = 4, repeated root) decays a bit faster, also without crossing. The solid curve (b = 2, complex roots) drops fastest, crosses below zero to about −0.16 near t = 1.8, and then settles back to 0.](../../assets/figures/ch09-three-cases.svg)
 
-This is a preview of the spring–mass system in Chapter 14: $b$ plays the role of friction. A lot of friction (real roots) means no oscillation; a little (complex roots) means the solution overshoots and oscillates while decaying.
+This is a preview of the spring–mass system in [Chapter 14](14-spring-mass.md#143-damping): $b$ plays the role of friction. A lot of friction (real roots) means no oscillation; a little (complex roots) means the solution overshoots and oscillates while decaying.
 
 **The general rule.** The **real parts** of the roots control growth or decay, and **imaginary parts** mean oscillation:
 

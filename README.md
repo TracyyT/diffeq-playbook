@@ -25,11 +25,11 @@ The guide is being written one chapter at a time. **Available** means written, v
 | | Status |
 |---|---|
 | Part 1: First-order equations, Chapters 01–08 (notes, practice, solutions, figures) | Available |
-| Chapters 09–13: Constant-coefficient equations, the Wronskian, reduction of order, undetermined coefficients, variation of parameters | Available |
+| Part 2: Second-order linear equations, Chapters 09–14 (notes, practice, solutions, figures) | Available |
 | Direction field plotting tool ([visualizations/direction_field.py](visualizations/direction_field.py)) | Available |
 | Part 3: Laplace transforms, Chapters 15–19 (notes, practice, solutions, figures) | Available |
 | Verification suite, math linter, link checker | Available |
-| Chapters 14 and 20–29 | Planned |
+| Parts 4–5: Power series and systems, Chapters 20–29 | Planned |
 | Cheat sheets (Markdown and printable PDF) | Planned |
 | Interactive tools on GitHub Pages | Planned |
 | Full website with notes and tools | Planned |
@@ -57,7 +57,7 @@ The parts build on each other in order. Within a part, follow the chapter number
 *Chapters 01–08 · Available: [01](notes/1-first-order/01-what-is-an-ode.md), [02](notes/1-first-order/02-direction-fields.md), [03](notes/1-first-order/03-separable-equations.md), [04](notes/1-first-order/04-linear-equations.md), [05](notes/1-first-order/05-modeling.md), [06](notes/1-first-order/06-existence-uniqueness.md), [07](notes/1-first-order/07-autonomous-equations.md), [08](notes/1-first-order/08-exact-equations.md)*
 
 **Part 2 · Second-order linear equations.** Constant-coefficient equations (real, complex, and repeated roots); the Wronskian and fundamental sets; reduction of order; undetermined coefficients; variation of parameters; spring–mass systems and damping.
-*Chapters 09–14 · Available: [09](notes/2-second-order/09-constant-coefficients.md), [10](notes/2-second-order/10-wronskian.md), [11](notes/2-second-order/11-reduction-of-order.md), [12](notes/2-second-order/12-undetermined-coefficients.md), [13](notes/2-second-order/13-variation-of-parameters.md); others planned*
+*Chapters 09–14 · Available: [09](notes/2-second-order/09-constant-coefficients.md), [10](notes/2-second-order/10-wronskian.md), [11](notes/2-second-order/11-reduction-of-order.md), [12](notes/2-second-order/12-undetermined-coefficients.md), [13](notes/2-second-order/13-variation-of-parameters.md), [14](notes/2-second-order/14-spring-mass.md)*
 
 **Part 3 · Laplace transforms.** The transform and its domain; inverse transforms with partial fractions; solving IVPs; step functions and piecewise forcing; impulse functions; convolution.
 *Chapters 15–19 · Available: [15](notes/3-laplace/15-laplace-transform.md), [16](notes/3-laplace/16-inverse-transforms-ivps.md), [17](notes/3-laplace/17-step-functions.md), [18](notes/3-laplace/18-impulse-functions.md), [19](notes/3-laplace/19-convolution.md)*
@@ -87,6 +87,7 @@ The parts build on each other in order. Within a part, follow the chapter number
 | 11 · Reduction of order | [practice](practice/2-second-order/11-reduction-of-order.md) | [solutions](solutions/2-second-order/11-reduction-of-order.md) |
 | 12 · Undetermined coefficients | [practice](practice/2-second-order/12-undetermined-coefficients.md) | [solutions](solutions/2-second-order/12-undetermined-coefficients.md) |
 | 13 · Variation of parameters | [practice](practice/2-second-order/13-variation-of-parameters.md) | [solutions](solutions/2-second-order/13-variation-of-parameters.md) |
+| 14 · Spring–mass systems | [practice](practice/2-second-order/14-spring-mass.md) | [solutions](solutions/2-second-order/14-spring-mass.md) |
 | 15 · The Laplace transform | [practice](practice/3-laplace/15-laplace-transform.md) | [solutions](solutions/3-laplace/15-laplace-transform.md) |
 | 16 · Inverse transforms and IVPs | [practice](practice/3-laplace/16-inverse-transforms-ivps.md) | [solutions](solutions/3-laplace/16-inverse-transforms-ivps.md) |
 | 17 · Step functions | [practice](practice/3-laplace/17-step-functions.md) | [solutions](solutions/3-laplace/17-step-functions.md) |

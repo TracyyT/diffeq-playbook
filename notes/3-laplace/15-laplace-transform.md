@@ -352,4 +352,4 @@ Full solutions: [solutions/3-laplace/15-laplace-transform.md](../../solutions/3-
 
 ---
 
-[Chapter index](../README.md) · Previous: 14 Spring–Mass Systems (coming soon) · Next: [16 Inverse Transforms and IVPs](16-inverse-transforms-ivps.md)
+[Chapter index](../README.md) · Previous: [14 Spring–Mass Systems](../2-second-order/14-spring-mass.md) · Next: [16 Inverse Transforms and IVPs](16-inverse-transforms-ivps.md)
