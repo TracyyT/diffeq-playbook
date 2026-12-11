@@ -124,7 +124,7 @@ For which numbers $r$ is $y = e^{rt}$ a solution of $y'' + y' - 6y = 0$?
 r^2e^{rt} + re^{rt} - 6e^{rt} = (r^2 + r - 6)\,e^{rt} = 0.
 ```
 
-Since $e^{rt}$ is never zero, we need $r^2 + r - 6 = (r + 3)(r - 2) = 0$, so $r = 2$ or $r = -3$. Both $e^{2t}$ and $e^{-3t}$ are solutions. (This trick of turning an ODE into an equation for a number is the main idea of Chapter 09.)
+Since $e^{rt}$ is never zero, we need $r^2 + r - 6 = (r + 3)(r - 2) = 0$, so $r = 2$ or $r = -3$. Both $e^{2t}$ and $e^{-3t}$ are solutions. (This trick of turning an ODE into an equation for a number is the main idea of [Chapter 09](../2-second-order/09-constant-coefficients.md).)
 
 ### The simplest ODEs: just integrate
 
