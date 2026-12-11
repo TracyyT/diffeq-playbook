@@ -6,7 +6,8 @@ rendering reliably:
 
   1. Display math goes in ```math fenced blocks, never $$ ... $$.
   2. Inline math that contains a backslash followed by punctuation
-     (\{ \} \, \; \! \\ ...) must use the $`...`$ form.
+     (\{ \} \, \; \! \\ ...) or an asterisk (convolution) must use the
+     $`...`$ form, since Markdown may read * as emphasis.
   3. Inline math must not start or end with a space.
   4. No \\newcommand (macros don't carry across blocks) and no align
      environments (use aligned inside a ```math block).
@@ -71,7 +72,7 @@ def lint(path):
             body = mm.group(1)
             if body != body.strip():
                 problems.append((n, f"inline math has edge spaces: ${body}$"))
-            if BACKSLASH_PUNCT.search(body):
+            if BACKSLASH_PUNCT.search(body) or "*" in body:
                 problems.append((n, f"use $`...`$ for: ${body}$"))
             if "\\newcommand" in body:
                 problems.append((n, "\\newcommand is not supported"))
