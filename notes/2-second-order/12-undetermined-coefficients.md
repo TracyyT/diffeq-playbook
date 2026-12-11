@@ -19,7 +19,7 @@ To solve $ay'' + by' + cy = g(t)$ we need **one** solution $Y$ of the full equat
 ## When to use this chapter
 
 - **Constant** coefficients $a$, $b$, $c$, **and** a right side $g(t)$ built from polynomials, exponentials $e^{\alpha t}$, $\cos\beta t$, $\sin\beta t$, and sums and products of these.
-- **Not here:** $g(t)$ like $\tan t$, $\sec t$, $\frac{1}{t}$, $\ln t$ (their derivatives keep producing new kinds of functions), or variable coefficients. For those, use variation of parameters (Chapter 13).
+- **Not here:** $g(t)$ like $\tan t$, $\sec t$, $\frac{1}{t}$, $\ln t$ (their derivatives keep producing new kinds of functions), or variable coefficients. For those, use variation of parameters ([Chapter 13](13-variation-of-parameters.md)).
 
 ---
 
@@ -331,4 +331,4 @@ Full solutions: [solutions/2-second-order/12-undetermined-coefficients.md](../..
 
 ---
 
-[Chapter index](../README.md) · Previous: [11 Reduction of Order](11-reduction-of-order.md) · Next: 13 Variation of Parameters (coming soon)
+[Chapter index](../README.md) · Previous: [11 Reduction of Order](11-reduction-of-order.md) · Next: [13 Variation of Parameters](13-variation-of-parameters.md)
