@@ -21,7 +21,7 @@ Chapter 10 says the general solution needs **two** independent solutions. Often 
 - A **second-order linear homogeneous** equation $y'' + p(t)y' + q(t)y = 0$ where you **already know one nonzero solution** $y_1$.
 - Variable coefficients, where the characteristic equation of Chapter 09 doesn't apply.
 - Explaining the $te^{rt}$ solution in the repeated-root case.
-- **Not here:** finding the first solution (it must be given or guessed), or nonzero right sides (Chapters [12](12-undetermined-coefficients.md)–13). Chapter 13 reuses the same "multiply by an unknown function" idea.
+- **Not here:** finding the first solution (it must be given or guessed), or nonzero right sides (Chapters [12](12-undetermined-coefficients.md)–[13](13-variation-of-parameters.md)). [Chapter 13](13-variation-of-parameters.md) reuses the same "multiply by an unknown function" idea.
 
 ---
 

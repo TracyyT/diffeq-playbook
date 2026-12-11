@@ -20,7 +20,7 @@ For $ay'' + by' + cy = 0$ with constant $a$, $b$, $c$, guess a solution of the f
 
 - A **second-order, linear, homogeneous** equation with **constant** coefficients: $ay'' + by' + cy = 0$, with $a$, $b$, $c$ numbers.
 - The same idea works for higher-order constant-coefficient equations (Practice P09.C5).
-- **Not here:** variable coefficients like $t^2y'' + ty' - y = 0$ (Chapters [10](10-wronskian.md)–[11](11-reduction-of-order.md)), or a nonzero right side (Chapters [12](12-undetermined-coefficients.md)–13).
+- **Not here:** variable coefficients like $t^2y'' + ty' - y = 0$ (Chapters [10](10-wronskian.md)–[11](11-reduction-of-order.md)), or a nonzero right side (Chapters [12](12-undetermined-coefficients.md)–[13](13-variation-of-parameters.md)).
 
 ---
 

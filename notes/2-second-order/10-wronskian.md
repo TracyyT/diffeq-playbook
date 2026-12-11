@@ -21,7 +21,7 @@ In Chapter 09 we found two solutions $y_1$, $y_2$ and wrote $y = c_1y_1 + c_2y_2
 - A **second-order linear homogeneous** equation $y'' + p(t)y' + q(t)y = 0$, now with coefficients that may depend on $t$.
 - You're given (or guess) two solutions and need to know whether $c_1y_1 + c_2y_2$ is the general solution.
 - You need the interval where an IVP has a unique solution.
-- **Not here:** how to *find* a second solution from a first one ([Chapter 11](11-reduction-of-order.md)), or nonzero right sides (Chapters [12](12-undetermined-coefficients.md)–13).
+- **Not here:** how to *find* a second solution from a first one ([Chapter 11](11-reduction-of-order.md)), or nonzero right sides (Chapters [12](12-undetermined-coefficients.md)–[13](13-variation-of-parameters.md)).
 
 ---
 
