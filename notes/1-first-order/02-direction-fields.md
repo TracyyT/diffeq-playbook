@@ -97,7 +97,7 @@ a family of **parallel lines of slope 2**. Along the isocline $y = 2t - m$, all 
 
 ![Direction field of y' = 2t − y for −3 ≤ t ≤ 3. Two dotted parallel lines mark the isoclines m = 0 (y = 2t) and m = −2. A dashed line marks the isocline m = 2, y = 2t − 2, which is also a solution. Three solution curves, from (0, 3), (−2, 4), and (0, −4), all bend toward the dashed line and run alongside it for large t.](../../assets/figures/ch02-isoclines.svg)
 
-**What the picture predicts:** every solution approaches the line $y = 2t - 2$ as $t$ grows. (In Chapter 04 you'll find the general solution $y = 2t - 2 + Ce^{-t}$, which shows exactly that.)
+**What the picture predicts:** every solution approaches the line $y = 2t - 2$ as $t$ grows. (In [Chapter 04](04-linear-equations.md) you'll find the general solution $y = 2t - 2 + Ce^{-t}$, which shows exactly that.)
 
 > [!NOTE]
 > Isoclines are usually **not** solution curves. A solution crosses an isocline at slope $m$; it doesn't run along it, unless the isocline happens to have slope $m$ itself, as here. The nullcline is a solution only in the same special situation (for example, an equilibrium of an autonomous equation).
