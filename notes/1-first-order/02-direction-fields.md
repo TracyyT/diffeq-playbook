@@ -227,4 +227,4 @@ Full solutions: [solutions/1-first-order/02-direction-fields.md](../../solutions
 
 ---
 
-[Chapter index](../README.md) · Previous: [01 What an ODE Is](01-what-is-an-ode.md) · Next: 03 Separable Equations (coming soon)
+[Chapter index](../README.md) · Previous: [01 What an ODE Is](01-what-is-an-ode.md) · Next: [03 Separable Equations](03-separable-equations.md)
