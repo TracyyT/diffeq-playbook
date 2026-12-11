@@ -8,7 +8,7 @@ Chapters follow the order a typical first course in ODEs teaches them. Each chap
 
 | # | Chapter | Status |
 |---|---|---|
-| 01 | What an ODE is: solutions, IVPs, classification | Planned |
+| 01 | [What an ODE is: solutions, IVPs, classification](1-first-order/01-what-is-an-ode.md) · [practice](../practice/1-first-order/01-what-is-an-ode.md) · [solutions](../solutions/1-first-order/01-what-is-an-ode.md) | Available |
 | 02 | Direction fields and sketching solutions | Planned |
 | 03 | Separable equations | Planned |
 | 04 | Linear equations and integrating factors | Planned |

@@ -24,9 +24,10 @@ The guide is being written one chapter at a time. **Available** means written, v
 
 | | Status |
 |---|---|
+| Chapter 01: What an ODE is (notes, practice, solutions, figures) | Available |
 | Part 3: Laplace transforms, Chapters 15–19 (notes, practice, solutions, figures) | Available |
 | Verification suite, math linter, link checker | Available |
-| Parts 1, 2, 4, 5: Chapters 1–14 and 20–29 | Planned |
+| Chapters 02–14 and 20–29 | Planned |
 | Cheat sheets (Markdown and printable PDF) | Planned |
 | Interactive tools on GitHub Pages | Planned |
 | Full website with notes and tools | Planned |
@@ -51,7 +52,7 @@ If you're preparing for an exam, read each chapter's summary and common mistakes
 The parts build on each other in order. Within a part, follow the chapter numbers. The full index with links is in [notes/README.md](notes/README.md).
 
 **Part 1 · First-order equations.** What a solution is; direction fields; separable, linear, and exact equations; existence and uniqueness; autonomous equations, phase lines, and stability; modeling.
-*Chapters 01–08 · Planned*
+*Chapters 01–08 · Available: [01](notes/1-first-order/01-what-is-an-ode.md); others planned*
 
 **Part 2 · Second-order linear equations.** Constant-coefficient equations (real, complex, and repeated roots); the Wronskian and fundamental sets; reduction of order; undetermined coefficients; variation of parameters; spring–mass systems and damping.
 *Chapters 09–14 · Planned*
@@ -71,6 +72,7 @@ The parts build on each other in order. Within a part, follow the chapter number
 
 | Chapter | Problems | Solutions |
 |---|---|---|
+| 01 · What an ODE is | [practice](practice/1-first-order/01-what-is-an-ode.md) | [solutions](solutions/1-first-order/01-what-is-an-ode.md) |
 | 15 · The Laplace transform | [practice](practice/3-laplace/15-laplace-transform.md) | [solutions](solutions/3-laplace/15-laplace-transform.md) |
 | 16 · Inverse transforms and IVPs | [practice](practice/3-laplace/16-inverse-transforms-ivps.md) | [solutions](solutions/3-laplace/16-inverse-transforms-ivps.md) |
 | 17 · Step functions | [practice](practice/3-laplace/17-step-functions.md) | [solutions](solutions/3-laplace/17-step-functions.md) |
