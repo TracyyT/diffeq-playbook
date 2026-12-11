@@ -21,7 +21,7 @@ In Chapter 09 we found two solutions $y_1$, $y_2$ and wrote $y = c_1y_1 + c_2y_2
 - A **second-order linear homogeneous** equation $y'' + p(t)y' + q(t)y = 0$, now with coefficients that may depend on $t$.
 - You're given (or guess) two solutions and need to know whether $c_1y_1 + c_2y_2$ is the general solution.
 - You need the interval where an IVP has a unique solution.
-- **Not here:** how to *find* a second solution from a first one (Chapter 11), or nonzero right sides (Chapters 12–13).
+- **Not here:** how to *find* a second solution from a first one ([Chapter 11](11-reduction-of-order.md)), or nonzero right sides (Chapters 12–13).
 
 ---
 
@@ -298,4 +298,4 @@ Full solutions: [solutions/2-second-order/10-wronskian.md](../../solutions/2-sec
 
 ---
 
-[Chapter index](../README.md) · Previous: [09 Homogeneous Equations with Constant Coefficients](09-constant-coefficients.md) · Next: 11 Reduction of Order (coming soon)
+[Chapter index](../README.md) · Previous: [09 Homogeneous Equations with Constant Coefficients](09-constant-coefficients.md) · Next: [11 Reduction of Order](11-reduction-of-order.md)
