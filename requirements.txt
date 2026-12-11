@@ -1,0 +1,4 @@
+# Tools for checking math and generating figures. Not needed to read the guide.
+sympy>=1.13
+matplotlib>=3.9
+pytest>=8.0

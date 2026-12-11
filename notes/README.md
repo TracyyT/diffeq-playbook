@@ -1,0 +1,66 @@
+# Chapter Index
+
+Chapters follow the order a typical first course in ODEs teaches them. Each chapter has matching practice problems and full solutions.
+
+**Status:** **Available** chapters are complete and verified. **Planned** chapters are not written yet.
+
+## Part 1 · First-Order Equations
+
+| # | Chapter | Status |
+|---|---|---|
+| 01 | What an ODE is: solutions, IVPs, classification | Planned |
+| 02 | Direction fields and sketching solutions | Planned |
+| 03 | Separable equations | Planned |
+| 04 | Linear equations and integrating factors | Planned |
+| 05 | Modeling with first-order equations | Planned |
+| 06 | Existence and uniqueness | Planned |
+| 07 | Autonomous equations and phase lines | Planned |
+| 08 | Exact equations | Planned |
+
+## Part 2 · Second-Order Linear Equations
+
+| # | Chapter | Status |
+|---|---|---|
+| 09 | Homogeneous equations with constant coefficients | Planned |
+| 10 | The Wronskian and fundamental sets of solutions | Planned |
+| 11 | Reduction of order | Planned |
+| 12 | Undetermined coefficients | Planned |
+| 13 | Variation of parameters | Planned |
+| 14 | Spring–mass systems | Planned |
+
+## Part 3 · Laplace Transforms
+
+| # | Chapter | Status |
+|---|---|---|
+| 15 | The Laplace transform | Planned |
+| 16 | Inverse transforms and solving IVPs | Planned |
+| 17 | [Step functions](3-laplace/17-step-functions.md) · [practice](../practice/3-laplace/17-step-functions.md) · [solutions](../solutions/3-laplace/17-step-functions.md) | Available |
+| 18 | Impulse functions | Planned |
+| 19 | Convolution | Planned |
+
+## Part 4 · Power Series Solutions
+
+| # | Chapter | Status |
+|---|---|---|
+| 20 | Power series review: convergence, radius, index shifting | Planned |
+| 21 | Series solutions near ordinary points | Planned |
+| 22 | General solutions and the radius of convergence | Planned |
+
+## Part 5 · Systems of First-Order Equations
+
+| # | Chapter | Status |
+|---|---|---|
+| 23 | Systems of ODEs and a matrix review | Planned |
+| 24 | Eigenvalues and eigenvectors | Planned |
+| 25 | Real distinct eigenvalues: nodes and saddles | Planned |
+| 26 | Complex eigenvalues: spirals and centers | Planned |
+| 27 | Repeated eigenvalues and generalized eigenvectors | Planned |
+| 28 | Phase portraits and stability | Planned |
+| 29 | The matrix exponential | Planned |
+
+## Appendices
+
+| | Topic | Status |
+|---|---|---|
+| A | Integration techniques you'll actually use | Planned |
+| B | Complex numbers and Euler's formula | Planned |

@@ -1,2 +1,136 @@
 # diffeq-playbook
-Just a Diff Eq study guide
+
+A study guide for a first course in ordinary differential equations: plain-language explanations, fully worked examples, original practice problems with complete solutions, and quick-reference sheets.
+
+The topics and their order follow MATH 308 (Differential Equations) at Texas A&M University, where this project started. It is written for anyone learning ODEs, at any school, and it is not affiliated with or endorsed by Texas A&M.
+
+Every worked example and every practice answer is checked by a computer algebra system before it is published (see [How the math is verified](#how-the-math-is-verified)).
+
+## Contents
+
+- [How to use this guide](#how-to-use-this-guide)
+- [Learning roadmap](#learning-roadmap)
+- [Practice problems and solutions](#practice-problems-and-solutions)
+- [Cheat sheets](#cheat-sheets)
+- [Interactive tools](#interactive-tools)
+- [How the math is verified](#how-the-math-is-verified)
+- [Repository layout](#repository-layout)
+- [Contributing](#contributing)
+- [License](#license)
+
+## Project status
+
+The guide is being written one chapter at a time. **Available** means written, verified, and ready to use. **Planned** means not written yet.
+
+| | Status |
+|---|---|
+| Chapter 17: Step functions (notes, practice, solutions, figures) | Available |
+| Verification suite, math linter, link checker | Available |
+| Chapters 1–16 and 18–29 | Planned |
+| Cheat sheets (Markdown and printable PDF) | Planned |
+| Interactive tools on GitHub Pages | Planned |
+| Full website with notes and tools | Planned |
+
+## How to use this guide
+
+Each chapter follows the same pattern:
+
+1. **The idea**: what the method is for, in a paragraph.
+2. **When to use it**: how to recognize the problem type.
+3. **Definitions and results**, with the conditions that make them true.
+4. **Worked examples**, from easy to exam-level, with no skipped algebra.
+5. **Common mistakes**, **special cases**, and **exam strategy**.
+6. **A summary** for quick review.
+
+Then try the matching practice set. Problems come in four tiers: **A** warm-up, **B** core, **C** exam-style, and **D** challenge. Solutions are in a separate file so you aren't tempted to peek.
+
+If you're preparing for an exam, read each chapter's summary and common mistakes, then work the C-tier problems under time pressure.
+
+## Learning roadmap
+
+The parts build on each other in order. Within a part, follow the chapter numbers. The full index with links is in [notes/README.md](notes/README.md).
+
+**Part 1 · First-order equations.** What a solution is; direction fields; separable, linear, and exact equations; existence and uniqueness; autonomous equations, phase lines, and stability; modeling.
+*Chapters 01–08 · Planned*
+
+**Part 2 · Second-order linear equations.** Constant-coefficient equations (real, complex, and repeated roots); the Wronskian and fundamental sets; reduction of order; undetermined coefficients; variation of parameters; spring–mass systems and damping.
+*Chapters 09–14 · Planned*
+
+**Part 3 · Laplace transforms.** The transform and its domain; inverse transforms with partial fractions; solving IVPs; step functions and piecewise forcing; impulse functions; convolution.
+*Chapters 15–19 · [Chapter 17](notes/3-laplace/17-step-functions.md) available, others planned*
+
+**Part 4 · Power series solutions.** Convergence and radius; index shifting; recurrence relations; series solutions near ordinary points; lower bounds on the radius of convergence.
+*Chapters 20–22 · Planned*
+
+**Part 5 · Systems.** Matrices and eigenvalues; real, complex, and repeated eigenvalues; generalized eigenvectors; phase portraits and stability; the matrix exponential.
+*Chapters 23–29 · Planned*
+
+**Prerequisites.** Calculus I and II (especially integration by parts and partial fractions). Some matrix algebra helps for Part 5, and Chapter 23 reviews what's needed.
+
+## Practice problems and solutions
+
+| Chapter | Problems | Solutions |
+|---|---|---|
+| 17 · Step functions | [practice](practice/3-laplace/17-step-functions.md) | [solutions](solutions/3-laplace/17-step-functions.md) |
+
+All problems are original. Each has a stable ID (for example `P17.B3`), so you can point to it exactly when asking a question or reporting an error.
+
+## Cheat sheets
+
+*Planned.* One sheet per part, plus a method selector ("which technique do I use?"), a Laplace transform table with domains, and a phase-portrait reference. Each will come as Markdown and as a printable PDF in [cheat-sheets/](cheat-sheets/).
+
+## Interactive tools
+
+*Planned.* Browser-based tools hosted on GitHub Pages: no install, no account. See [interactive/README.md](interactive/README.md) for the list:
+
+- direction field visualizer
+- phase portrait generator
+- eigenvalue and eigenvector visualizer
+- spring–mass simulation
+- power series convergence visualizer
+- Laplace transform explorer
+- method selector
+
+## How the math is verified
+
+Every worked example and practice answer has a matching check in [scripts/verify/](scripts/verify/), written with [SymPy](https://www.sympy.org). The checks confirm transforms and their domains, compare inverse transforms numerically, and substitute each IVP solution back into its equation on every interval, including the initial conditions and continuity at switch times.
+
+Two more scripts keep the Markdown healthy:
+- [scripts/lint_math.py](scripts/lint_math.py) catches math that GitHub would render incorrectly;
+- [scripts/check_links.py](scripts/check_links.py) checks that every internal link and image resolves.
+
+To run everything locally:
+
+```sh
+python -m pip install -r requirements.txt
+python scripts/lint_math.py
+python scripts/check_links.py
+python -m pytest scripts/verify
+```
+
+## Repository layout
+
+```text
+notes/           chapters, grouped by part
+practice/        problems, mirroring notes/
+solutions/       full solutions, mirroring practice/
+cheat-sheets/    quick-reference sheets (planned)
+interactive/     browser tools for GitHub Pages (planned)
+visualizations/  Python scripts that generate every figure
+assets/figures/  generated figures used by the notes
+scripts/         verification suite, math linter, link checker
+templates/       starting points for new chapters and problem sets
+```
+
+## Contributing
+
+Corrections, new problems, and clearer explanations are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) and [STYLE_GUIDE.md](STYLE_GUIDE.md) first. If you've found a mathematical error, please [open an erratum issue](https://github.com/TracyyT/diffeq-playbook/issues/new?template=erratum.md) with the chapter and problem ID.
+
+## License
+
+This repository uses two licenses:
+
+- **Educational content** (notes, problems, solutions, cheat sheets, figures) is licensed under [CC BY 4.0](LICENSE-CONTENT.md). You may share and adapt it, including commercially, as long as you give credit.
+- **Code** (interactive tools, scripts, figure generators) is licensed under the [MIT License](LICENSE).
+
+[LICENSE-CONTENT.md](LICENSE-CONTENT.md) lists exactly which files fall under which license.

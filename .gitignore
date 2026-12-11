@@ -1,0 +1,16 @@
+# Private course materials used only as a reference. Never commit these.
+reference-materials/
+
+# OS and editor files
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# Node (future interactive tools)
+node_modules/
+
+.env
