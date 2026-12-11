@@ -277,4 +277,4 @@ Full solutions: [solutions/1-first-order/01-what-is-an-ode.md](../../solutions/1
 
 ---
 
-[Chapter index](../README.md) · Next: 02 Direction Fields (coming soon)
+[Chapter index](../README.md) · Next: [02 Direction Fields](02-direction-fields.md)
