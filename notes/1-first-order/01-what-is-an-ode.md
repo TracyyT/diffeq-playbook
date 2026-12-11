@@ -251,7 +251,7 @@ In words: $y$ and its derivatives appear only to the first power, are never mult
 
 ## Special cases worth knowing
 
-- **Equilibrium (constant) solutions** have $y' = 0$. For $y' = f(y)$ they're the roots of $f$. Look for them first; they organize the whole picture (Chapter 07).
+- **Equilibrium (constant) solutions** have $y' = 0$. For $y' = f(y)$ they're the roots of $f$. Look for them first; they organize the whole picture ([Chapter 07](07-autonomous-equations.md)).
 - **The family $y = Ce^{kt}$** includes $C = 0$. Its constant multiplies, unlike $y = \int f + C$, where it adds.
 - **Implicit solutions.** Sometimes the answer is an equation like $t^2 + y^2 = 25$ rather than a formula for $y$. It still counts, on an interval where it defines $y$ as a differentiable function of $t$ (Practice P01.C3, and Chapter 03).
 
