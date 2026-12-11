@@ -20,7 +20,7 @@ For $ay'' + by' + cy = 0$ with constant $a$, $b$, $c$, guess a solution of the f
 
 - A **second-order, linear, homogeneous** equation with **constant** coefficients: $ay'' + by' + cy = 0$, with $a$, $b$, $c$ numbers.
 - The same idea works for higher-order constant-coefficient equations (Practice P09.C5).
-- **Not here:** variable coefficients like $t^2y'' + ty' - y = 0$ (Chapters [10](10-wronskian.md)–11), or a nonzero right side (Chapters 12–13).
+- **Not here:** variable coefficients like $t^2y'' + ty' - y = 0$ (Chapters [10](10-wronskian.md)–[11](11-reduction-of-order.md)), or a nonzero right side (Chapters 12–13).
 
 ---
 
@@ -162,7 +162,7 @@ If $b^2 - 4ac = 0$, there's only one root, $r = -\frac{b}{2a}$, which gives only
 ay'' + by' + cy = \Big[\underbrace{(ar^2 + br + c)}_{=\,0\text{ (r is a root)}}\,t + \underbrace{(2ar + b)}_{=\,0\text{ since } r = -b/(2a)}\Big]e^{rt} = 0.
 ```
 
-The second bracket vanishes *only* for a repeated root, which is why this trick is special to Case 3. (Chapter 11 shows how to *discover* $te^{rt}$ instead of verifying it.)
+The second bracket vanishes *only* for a repeated root, which is why this trick is special to Case 3. ([Chapter 11](11-reduction-of-order.md#112-repeated-roots-revisited) shows how to *discover* $te^{rt}$ instead of verifying it.)
 
 ### Example 9.5: a repeated-root IVP
 
