@@ -220,7 +220,7 @@ Find the solutions of $y' = \dfrac{e^{t}(y + 1)}{y^2}$.
 - **Finite-time blow-up.** $y' = 1 + y^2$ gives $y = \tan(t + C)$, which escapes to infinity at finite $t$. Nonlinear equations can do this even when the right side looks harmless (P03.B1, P03.D3).
 - **Every autonomous equation is separable,** but the $y$-integral may need partial fractions (Example 3.4) or may not be elementary at all.
 - **A substitution can create separability.** $y' = (t + y)^2$ isn't separable, but $v = t + y$ turns it into $v' = 1 + v^2$ (P03.D2).
-- **Linear homogeneous equations** $y' + p(t)y = 0$ are separable: $`y = Ce^{-\int p\,dt}`$. That's the starting point of Chapter 04.
+- **Linear homogeneous equations** $y' + p(t)y = 0$ are separable: $`y = Ce^{-\int p\,dt}`$. That's the starting point of [Chapter 04](04-linear-equations.md).
 
 ## Exam strategy
 
@@ -245,4 +245,4 @@ Full solutions: [solutions/1-first-order/03-separable-equations.md](../../soluti
 
 ---
 
-[Chapter index](../README.md) · Previous: [02 Direction Fields](02-direction-fields.md) · Next: 04 Linear Equations (coming soon)
+[Chapter index](../README.md) · Previous: [02 Direction Fields](02-direction-fields.md) · Next: [04 Linear Equations](04-linear-equations.md)
