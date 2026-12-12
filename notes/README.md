@@ -50,7 +50,7 @@ Chapters follow the order a typical first course in ODEs teaches them. Each chap
 
 | # | Chapter | Status |
 |---|---|---|
-| 23 | Systems of ODEs and a matrix review | Planned |
+| 23 | [Systems of ODEs and a matrix review](5-systems/23-systems.md) · [practice](../practice/5-systems/23-systems.md) · [solutions](../solutions/5-systems/23-systems.md) | Available |
 | 24 | Eigenvalues and eigenvectors | Planned |
 | 25 | Real distinct eigenvalues: nodes and saddles | Planned |
 | 26 | Complex eigenvalues: spirals and centers | Planned |

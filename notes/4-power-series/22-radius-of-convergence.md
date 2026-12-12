@@ -272,4 +272,4 @@ Full solutions: [solutions/4-power-series/22-radius-of-convergence.md](../../sol
 
 ---
 
-[Chapter index](../README.md) · Previous: [21 Series Solutions Near Ordinary Points](21-series-solutions.md) · Next: 23 Systems of ODEs and a Matrix Review (coming soon)
+[Chapter index](../README.md) · Previous: [21 Series Solutions Near Ordinary Points](21-series-solutions.md) · Next: [23 Systems of ODEs and a Matrix Review](../5-systems/23-systems.md)
