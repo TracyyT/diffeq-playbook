@@ -228,7 +228,7 @@ This **recurrence** gives $a_1 = a_0$, $a_2 = \frac{a_1}{2} = \frac{a_0}{2}$, $a
 y = a_0\sum_{n=0}^{\infty} \frac{x^n}{n!} = a_0\,e^x,
 ```
 
-the answer we already knew. Chapter 21 does the same for equations whose solutions we **don't** know.
+the answer we already knew. [Chapter 21](21-series-solutions.md) does the same for equations whose solutions we **don't** know.
 
 ---
 
@@ -269,4 +269,4 @@ Full solutions: [solutions/4-power-series/20-power-series.md](../../solutions/4-
 
 ---
 
-[Chapter index](../README.md) · Previous: [19 Convolution](../3-laplace/19-convolution.md) · Next: 21 Series Solutions Near Ordinary Points (coming soon)
+[Chapter index](../README.md) · Previous: [19 Convolution](../3-laplace/19-convolution.md) · Next: [21 Series Solutions Near Ordinary Points](21-series-solutions.md)
