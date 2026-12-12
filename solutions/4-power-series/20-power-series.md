@@ -182,7 +182,7 @@ y = 1 + x^2 - \frac{x^4}{3} + \frac{x^6}{5} - \frac{x^8}{7} + \cdots.
 1 + x\arctan x = 1 + x^2 - \frac{x^4}{3} + \frac{x^6}{5} - \cdots,
 ```
 
-matching (b). The radius is $1$, which fits the zeros $\pm i$ of $1 + x^2$ (Chapter 22).
+matching (b). The radius is $1$, which fits the zeros $\pm i$ of $1 + x^2$ ([Chapter 22](../../notes/4-power-series/22-radius-of-convergence.md)).
 
 ### P20.C2
 

@@ -21,7 +21,7 @@ For an equation like $y'' - 2xy = 0$, none of the earlier methods apply: the coe
 
 - A second-order linear homogeneous equation $P(x)y'' + Q(x)y' + R(x)y = 0$ with **polynomial** coefficients (or, more generally, coefficients with power series).
 - The point $x_0$ where you want the solution is an **ordinary point** (defined below).
-- **Not here:** singular points (where $P(x_0) = 0$), which need a modified method beyond this course; the radius of convergence and the fundamental set (Chapter 22).
+- **Not here:** singular points (where $P(x_0) = 0$), which need a modified method beyond this course; the radius of convergence and the fundamental set ([Chapter 22](22-radius-of-convergence.md)).
 
 ---
 
@@ -117,7 +117,7 @@ y = a_0\left(1 + \frac{x^3}{3} + \frac{x^6}{45} + \frac{x^9}{1620} + \cdots\righ
 
 ![The solution of y'' − 2xy = 0 with y(0) = 1, y'(0) = 0 for −3 ≤ x ≤ 1.8, computed numerically (thick solid), with two partial sums of its series. Near 0 all three curves coincide. The dashed partial sum with terms up to x^6 peels away from the solution below about x = −1.8, rising steeply. The dotted partial sum with terms up to x^12 follows the solution much farther, separating only near x = −2.8.](../../assets/figures/ch21-partial-sums.svg)
 
-More terms extend the agreement farther from $0$. Here the series converges for **every** $x$ (P21.D3; Chapter 22 explains why), so enough terms reach any point.
+More terms extend the agreement farther from $0$. Here the series converges for **every** $x$ (P21.D3; [Chapter 22](22-radius-of-convergence.md) explains why), so enough terms reach any point.
 
 ### Example 21.3: a series that stops
 
@@ -268,4 +268,4 @@ Full solutions: [solutions/4-power-series/21-series-solutions.md](../../solution
 
 ---
 
-[Chapter index](../README.md) · Previous: [20 Power Series Review](20-power-series.md) · Next: 22 General Solutions and the Radius of Convergence (coming soon)
+[Chapter index](../README.md) · Previous: [20 Power Series Review](20-power-series.md) · Next: [22 General Solutions and the Radius of Convergence](22-radius-of-convergence.md)

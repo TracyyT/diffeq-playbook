@@ -112,7 +112,7 @@ It converges when $\lvert -x^2\rvert < 1$, that is, $\lvert x\rvert < 1$. So $R 
 
 ![The function 1/(1 + x^2) (thick solid) for −1.6 ≤ x ≤ 1.6, with two partial sums of its series. The shaded band −1 < x < 1 marks where the series converges. Inside it, the dashed partial sum 1 − x^2 + x^4 and the dotted partial sum with terms up to x^10 both hug the curve near 0. Outside it, both partial sums shoot off, one up and one down, while the function stays small and smooth.](../../assets/figures/ch20-partial-sums.svg)
 
-**A puzzle.** The function $\frac{1}{1 + x^2}$ is smooth for **every** real $x$. So why does the series stop converging at $\lvert x\rvert = 1$? Because $1 + z^2 = 0$ at the **complex** points $z = \pm i$, at distance 1 from the center. A power series converges on a disk in the complex plane, and the disk can't reach past a point where the function blows up. Chapter 22 uses exactly this to predict the radius of series solutions.
+**A puzzle.** The function $\frac{1}{1 + x^2}$ is smooth for **every** real $x$. So why does the series stop converging at $\lvert x\rvert = 1$? Because $1 + z^2 = 0$ at the **complex** points $z = \pm i$, at distance 1 from the center. A power series converges on a disk in the complex plane, and the disk can't reach past a point where the function blows up. [Chapter 22](22-radius-of-convergence.md) uses exactly this to predict the radius of series solutions.
 
 ## 20.3 Differentiating term by term
 
