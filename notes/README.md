@@ -44,7 +44,7 @@ Chapters follow the order a typical first course in ODEs teaches them. Each chap
 |---|---|---|
 | 20 | [Power series review: convergence, radius, index shifting](4-power-series/20-power-series.md) · [practice](../practice/4-power-series/20-power-series.md) · [solutions](../solutions/4-power-series/20-power-series.md) | Available |
 | 21 | [Series solutions near ordinary points](4-power-series/21-series-solutions.md) · [practice](../practice/4-power-series/21-series-solutions.md) · [solutions](../solutions/4-power-series/21-series-solutions.md) | Available |
-| 22 | General solutions and the radius of convergence | Planned |
+| 22 | [General solutions and the radius of convergence](4-power-series/22-radius-of-convergence.md) · [practice](../practice/4-power-series/22-radius-of-convergence.md) · [solutions](../solutions/4-power-series/22-radius-of-convergence.md) | Available |
 
 ## Part 5 · Systems of First-Order Equations
 

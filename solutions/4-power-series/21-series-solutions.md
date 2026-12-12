@@ -33,7 +33,7 @@
 
 **(b)** $P = x = 0$ at $x = 0$. So $0$ is a **singular** point; the method of this chapter doesn't apply there.
 
-**(c)** $P = x^2 + 9$ is never zero for real $x$ (its zeros are $\pm 3i$). Every real point is ordinary, including $0$. (The complex zeros will matter for the radius in Chapter 22.)
+**(c)** $P = x^2 + 9$ is never zero for real $x$ (its zeros are $\pm 3i$). Every real point is ordinary, including $0$. (The complex zeros will matter for the radius in [Chapter 22](../../notes/4-power-series/22-radius-of-convergence.md).)
 
 ### P21.A2
 
