@@ -30,7 +30,8 @@ The guide is being written one chapter at a time. **Available** means written, v
 | Part 3: Laplace transforms, Chapters 15–19 (notes, practice, solutions, figures) | Available |
 | Verification suite, math linter, link checker | Available |
 | Part 4: Power series solutions, Chapters 20–22 (notes, practice, solutions, figures) | Available |
-| Part 5: Systems, Chapters 23–29 | Planned |
+| Chapter 23: Systems of ODEs and a matrix review | Available |
+| Chapters 24–29: Eigenvalues, phase portraits, the matrix exponential | Planned |
 | Cheat sheets (Markdown and printable PDF) | Planned |
 | Interactive tools on GitHub Pages | Planned |
 | Full website with notes and tools | Planned |
@@ -67,9 +68,9 @@ The parts build on each other in order. Within a part, follow the chapter number
 *Chapters 20–22 · Available: [20](notes/4-power-series/20-power-series.md), [21](notes/4-power-series/21-series-solutions.md), [22](notes/4-power-series/22-radius-of-convergence.md)*
 
 **Part 5 · Systems.** Matrices and eigenvalues; real, complex, and repeated eigenvalues; generalized eigenvectors; phase portraits and stability; the matrix exponential.
-*Chapters 23–29 · Planned*
+*Chapters 23–29 · Available: [23](notes/5-systems/23-systems.md); others planned*
 
-**Prerequisites.** Calculus I and II (especially integration by parts and partial fractions). Some matrix algebra helps for Part 5, and Chapter 23 reviews what's needed.
+**Prerequisites.** Calculus I and II (especially integration by parts and partial fractions). Some matrix algebra helps for Part 5, and [Chapter 23](notes/5-systems/23-systems.md) reviews what's needed.
 
 ## Practice problems and solutions
 
@@ -97,6 +98,7 @@ The parts build on each other in order. Within a part, follow the chapter number
 | 20 · Power series review | [practice](practice/4-power-series/20-power-series.md) | [solutions](solutions/4-power-series/20-power-series.md) |
 | 21 · Series solutions near ordinary points | [practice](practice/4-power-series/21-series-solutions.md) | [solutions](solutions/4-power-series/21-series-solutions.md) |
 | 22 · General solutions and the radius of convergence | [practice](practice/4-power-series/22-radius-of-convergence.md) | [solutions](solutions/4-power-series/22-radius-of-convergence.md) |
+| 23 · Systems of ODEs and a matrix review | [practice](practice/5-systems/23-systems.md) | [solutions](solutions/5-systems/23-systems.md) |
 
 All problems are original. Each has a stable ID (for example `P17.B3`), so you can point to it exactly when asking a question or reporting an error.
 
